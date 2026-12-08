@@ -16,7 +16,7 @@ TillEase is live in 100+ shops across the UAE as of 2026.
 
 ## Key facts
 
-- Headquartered in Ajman, United Arab Emirates.
+- Headquartered at Amber Gem Tower - 26th Floor Sheikh Khalifa Bin Zayed St - Al Rashidiya 3 - Ajman, United Arab Emirates.
 - Offline-first hybrid architecture: local processing with automatic cloud sync, not a cloud-only system.
 - Generates FTA (Federal Tax Authority) VAT-compliant tax invoices, including on offline sales.
 - Provides full hardware supply and installation (touchscreens, receipt printers, barcode scanners) alongside the software.
@@ -25,6 +25,7 @@ TillEase is live in 100+ shops across the UAE as of 2026.
 ## Contact
 
 - Website: https://tillease.co
+- Address: Amber Gem Tower - 26th Floor Sheikh Khalifa Bin Zayed St - Al Rashidiya 3 - Ajman, United Arab Emirates
 - Support email: support@tillease.co
 - Phone / WhatsApp: +971 52 671 3477
 - Book a demo: https://tillease.co/contact
