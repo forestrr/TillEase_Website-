@@ -8,11 +8,11 @@ TillEase is live in 100+ shops across the UAE as of 2026.
 
 ## Products
 
-- [Retail & Supermarket POS](https://tillease.co/retail): Barcode checkout, inventory management, supplier tracking, VAT-compliant invoicing, and multi-branch sync for supermarkets and retail shops.
-- [Restaurant & Cafe POS](https://tillease.co/restaurant): Kitchen display system, waiter app, caller ID, and delivery platform integration (Talabat, Deliveroo, Noon Food, Keeta, Smiles) for restaurants and cafes.
-- [Laundry & Dry Clean Management Software](https://tillease.co/laundry): Multi-branch order tracking, driver app for pickup/delivery, and WhatsApp order status updates.
-- [Salon & Spa POS](https://tillease.co/salon): Appointment booking, staff commission tracking, and package/membership management.
-- [Pricing](https://tillease.co/pricing): One-time software license plus an optional Annual Maintenance Contract (AMC) for support and updates.
+- [Retail & Supermarket POS](https://www.tillease.co/retail): Barcode checkout, inventory management, supplier tracking, VAT-compliant invoicing, and multi-branch sync for supermarkets and retail shops.
+- [Restaurant & Cafe POS](https://www.tillease.co/restaurant): Kitchen display system, waiter app, caller ID, and delivery platform integration (Talabat, Deliveroo, Noon Food, Keeta, Smiles) for restaurants and cafes.
+- [Laundry & Dry Clean Management Software](https://www.tillease.co/laundry): Multi-branch order tracking, driver app for pickup/delivery, and WhatsApp order status updates.
+- [Salon & Spa POS](https://www.tillease.co/salon): Appointment booking, staff commission tracking, and package/membership management.
+- [Pricing](https://www.tillease.co/pricing): One-time software license plus an optional Annual Maintenance Contract (AMC) for support and updates.
 
 ## Key facts
 
@@ -24,20 +24,20 @@ TillEase is live in 100+ shops across the UAE as of 2026.
 
 ## Contact
 
-- Website: https://tillease.co
+- Website: https://www.tillease.co
 - Address: Amber Gem Tower - 26th Floor Sheikh Khalifa Bin Zayed St - Al Rashidiya 3 - Ajman, United Arab Emirates
 - Support email: support@tillease.co
 - Phone / WhatsApp: +971 52 671 3477
-- Book a demo: https://tillease.co/contact
+- Book a demo: https://www.tillease.co/contact
 
 ## Blog
 
-- [UAE E-Invoicing 2027 & Tax Invoicing Rules: A Complete POS Readiness Pillar](https://tillease.co/blog/uae-e-invoicing-2027-pos-tax-invoice-guide)
-- [7 Real POS Pain Points Hurting UAE Retailers & Restaurants (And How to Fix Them)](https://tillease.co/blog/uae-pos-customer-pain-points-solutions)
-- [Future-Proofing Your UAE POS in 2027: Software Updates, Hybrid Sync & Tax Compliance](https://tillease.co/blog/future-proof-pos-updates-2027-uae-checklist)
-- [How to Choose the Best POS for Your Supermarket in the UAE](https://tillease.co/blog/best-pos-supermarket-uae)
-- [VAT Compliant POS Software UAE: Complete Guide to Tax Invoicing](https://tillease.co/blog/vat-compliant-invoicing)
-- [Offline vs Cloud POS: What Works Best for UAE Restaurants?](https://tillease.co/blog/offline-vs-cloud-pos)
+- [UAE E-Invoicing 2027 & Tax Invoicing Rules: A Complete POS Readiness Pillar](https://www.tillease.co/blog/uae-e-invoicing-2027-pos-tax-invoice-guide)
+- [7 Real POS Pain Points Hurting UAE Retailers & Restaurants (And How to Fix Them)](https://www.tillease.co/blog/uae-pos-customer-pain-points-solutions)
+- [Future-Proofing Your UAE POS in 2027: Software Updates, Hybrid Sync & Tax Compliance](https://www.tillease.co/blog/future-proof-pos-updates-2027-uae-checklist)
+- [How to Choose the Best POS for Your Supermarket in the UAE](https://www.tillease.co/blog/best-pos-supermarket-uae)
+- [VAT Compliant POS Software UAE: Complete Guide to Tax Invoicing](https://www.tillease.co/blog/vat-compliant-invoicing)
+- [Offline vs Cloud POS: What Works Best for UAE Restaurants?](https://www.tillease.co/blog/offline-vs-cloud-pos)
 
 ## License
 

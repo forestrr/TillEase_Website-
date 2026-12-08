@@ -13,4 +13,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://tillease.co/sitemap.xml
+Sitemap: https://www.tillease.co/sitemap.xml
